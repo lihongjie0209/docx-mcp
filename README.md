@@ -2,6 +2,10 @@
 
 A Node.js MCP server that lets clients create, query, edit, and save DOCX documents using a JSON schema, powered by the `docx` library.
 
+<a href="https://glama.ai/mcp/servers/@lihongjie0209/docx-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@lihongjie0209/docx-mcp/badge" alt="DOCX Server MCP server" />
+</a>
+
 ## Features
 - **Complete DOCX operations**: Create, edit, and save Word documents via Model Context Protocol (MCP)
 - **JSON Schema validation**: Structured document definition with comprehensive validation
